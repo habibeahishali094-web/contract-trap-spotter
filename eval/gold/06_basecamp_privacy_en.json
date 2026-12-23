@@ -1,0 +1,58 @@
+{
+  "title": "37signals (Basecamp) Privacy Policy",
+  "lang": "en",
+  "split": "kor1",
+  "source": "https://github.com/basecamp/policies",
+  "commit": "05fb1f9ddaaf604fc5816990fa66f3ffd7f0a462",
+  "license": "CC BY 4.0",
+  "risks": [
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "sends information to the ad network"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "one-way hash of your email address with ad companies"
+    },
+    {
+      "rule_id": "kvkk_international_transfer",
+      "anchor": "all data infrastructure are located in the U.S."
+    },
+    {
+      "rule_id": "kvkk_international_transfer",
+      "anchor": "transferred to and stored in the United States"
+    },
+    {
+      "rule_id": "kvkk_international_transfer",
+      "anchor": "EU personal data may be transferred to the U.S."
+    },
+    {
+      "rule_id": "kvkk_explicit_consent",
+      "anchor": "you consent to this transfer"
+    },
+    {
+      "rule_id": "kvkk_retention_period",
+      "anchor": "We may also retain and use this information as necessary"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "We may update this policy as needed"
+    }
+  ],
+  "disputed": [
+    "some third-party subprocessors",
+    "use third-party processors",
+    "merges with another company",
+    "de-identified or aggregated data",
+    "respond to legal process",
+    "requiring us to disclose data",
+    "retain that for use in mitigating",
+    "for the time necessary for the purposes",
+    "for which we retain information",
+    "retain certain information in order",
+    "verify your identity",
+    "integrate a third-party service",
+    "third-party cookie",
+    "held in backups"
+  ]
+}

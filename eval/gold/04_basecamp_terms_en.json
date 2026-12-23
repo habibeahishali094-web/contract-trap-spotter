@@ -1,0 +1,76 @@
+{
+  "title": "37signals (Basecamp) Terms of Service",
+  "lang": "en",
+  "split": "ayar",
+  "source": "https://github.com/basecamp/policies",
+  "commit": "05fb1f9ddaaf604fc5816990fa66f3ffd7f0a462",
+  "license": "CC BY 4.0",
+  "risks": [
+    {
+      "rule_id": "liability_cap",
+      "anchor": "will not be liable for any loss or damage from your failure"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "not liable for any damages or losses resulting from your use of the API"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "not liable or accountable for any of these third-party"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "Company shall not be liable, in law"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "at your sole risk"
+    },
+    {
+      "rule_id": "cancel_barrier",
+      "anchor": "email or phone request to cancel your account"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "do not automatically prorate"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "suspend or terminate your account and refuse"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "refuse the use of the Services to anyone"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "cut off access without prior notice"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "We may update these Terms of Service"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "you are agreeing to the latest Terms"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "modify or discontinue, temporarily"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "change the prices for existing customers"
+    }
+  ],
+  "disputed": [
+    "solely responsible for properly canceling",
+    "without express written permission",
+    "we may terminate your account",
+    "in our sole discretion to refuse or remove",
+    "temporarily disable your account",
+    "result in the temporary or permanent suspension",
+    "limited license to use the content",
+    "make no guarantees"
+  ]
+}

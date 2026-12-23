@@ -1,0 +1,299 @@
+[
+  {
+    "id": "kvkk_explicit_consent",
+    "title": "Açık rıza olmadan veri kullanımı",
+    "source": "kvkk",
+    "severity": "high",
+    "description": "Kişisel verilerin kullanıcının açık rızası alınmadan paylaşılması veya kullanılması; ya da rızanın sırf siteyi kullanmaktan çıkarılması.",
+    "patterns": [
+      "(rıza|onay|izin|izn)\\S*( \\S+){0,3} (olmadan|olmaksızın|alınmadan|alınmaksızın|gerekmeksizin|almadan)",
+      "without (your |any |further |prior |explicit |additional )*(permission|consent)"
+    ],
+    "exclude": [
+      "(paylaş|aktar|sat|kullan|işle|ver)(ma|me)(yız|yiz|z)",
+      "\\b(do not|don't|will not|won't|never|may not|must not|cannot|can't)\\b"
+    ],
+    "examples": [
+      "Kullanıcı verileri, onay alınmaksızın iş ortaklarıyla paylaşılabilir."
+    ],
+    "plain": "Verin, sana ayrıca sorulmadan kullanılabilir ya da başkasına verilebilir.",
+    "action": "Hesap ayarlarında veri paylaşımı seçeneklerine bak, kapatılabiliyorsa kapat."
+  },
+  {
+    "id": "kvkk_international_transfer",
+    "title": "Yurt dışına veri aktarımı",
+    "source": "kvkk",
+    "severity": "high",
+    "description": "Kişisel verilerin yurt dışına aktarılması veya yurt dışındaki sunucularda tutulması.",
+    "patterns": [
+      "yurt ?dışı",
+      "uluslararası \\S*( \\S+){0,4} aktar",
+      "yargı bölge\\S+ aktar",
+      "(transfer|store|process)\\S*( \\S+){0,10} (outside (of )?(your|the)|abroad|internationally|other countries|in the united states)"
+    ],
+    "exclude": [
+      "aktar(ılma|ma)(z|yız)"
+    ],
+    "examples": [
+      "Toplanan veriler yurt dışındaki sunucularımızda barındırılabilir."
+    ],
+    "plain": "Bilgilerin başka bir ülkede saklanabilir. Orada farklı veri koruma kuralları geçerli olabilir.",
+    "action": "Hangi ülkeye ve hangi güvenceyle aktarıldığının yazıp yazmadığını kontrol et."
+  },
+  {
+    "id": "kvkk_retention_period",
+    "title": "Süresiz saklama",
+    "source": "kvkk",
+    "severity": "medium",
+    "description": "Kişisel verilerin süresiz veya hesap kapandıktan sonra da belirsiz süreyle saklanması.",
+    "patterns": [
+      "süresiz\\S*( \\S+){0,2} (sakla|tut|muhafaza|barındır)",
+      "kalıcı olarak (tut|sakla)",
+      "(kapat|sil)\\S*( \\S+){0,4} (bile|sonra)( \\S+){0,6} (sakla|tut)(n|ul|ma|ar|ab)",
+      "istediğimiz (zamana|süre)",
+      "\\bindefinitely\\b",
+      "(retain|keep|store)( \\S+){0,6} (as long as we|after (you|your account))",
+      "daha uzun süre\\S*( \\S+){0,3} (sakla|tut)"
+    ],
+    "examples": [
+      "Hesabınızı kapatsanız bile verileriniz sistemimizde kalıcı olarak tutulur."
+    ],
+    "plain": "Hesabını kapatsan bile verilerin ne zaman silineceği belli olmayabilir.",
+    "action": "Hesabı kapatırken verilerinin silinmesini ayrıca ve yazılı olarak iste."
+  },
+  {
+    "id": "kvkk_identity_request",
+    "title": "Gereksiz kimlik bilgisi talebi",
+    "source": "kvkk",
+    "severity": "medium",
+    "description": "Hizmet için gerekli olmadığı hâlde T.C. kimlik numarası veya resmî kimlik belgesi istenmesi.",
+    "patterns": [
+      "t\\.? ?c\\.? kimlik",
+      "kimlik (numara|no|belge|fotokopi)",
+      "\\b(national id|id number|passport number|government[- ]issued id)"
+    ],
+    "examples": [
+      "Hizmetimizi kullanmak için T.C. kimlik numaranızı girmeniz zorunludur."
+    ],
+    "plain": "Senden kimlik numarası ya da kimlik belgesi isteniyor.",
+    "action": "Hizmetin bunu gerçekten neden istediğini sor, zorunlu değilse paylaşma."
+  },
+  {
+    "id": "custom_third_party_share",
+    "title": "Verinin üçüncü taraflara verilmesi",
+    "source": "custom",
+    "severity": "low",
+    "description": "Kullanıcı verilerinin iş ortakları, reklam ortakları, grup şirketleri veya diğer üçüncü taraflarla paylaşılması.",
+    "patterns": [
+      "(üçüncü (taraf|kişi)|iş ortak|reklam ortak|pazarlama ortak|grup şirket|iştirak)\\S*( \\S+){0,8} (paylaş|aktar|ifşa|sat[ıa]l|devred)",
+      "(paylaş|aktar|ifşa)\\S*( \\S+){0,8} (üçüncü taraf|iş ortak|grup şirket)",
+      "(share|disclose|sell|provide|available)\\b( \\S+){0,14} (third[- ]part|partners|affiliates|advertisers)",
+      "(taraf|kişi|kurum|kuruluş)\\S*( \\S+){0,2} ifşa (edebil|edil)"
+    ],
+    "exclude": [
+      "(paylaş|aktar|sat)(ma|me)(yız|yiz|z)",
+      "\\b(do not|don't|will not|won't|never)( \\S+){0,4} (share|disclose|sell|provide)"
+    ],
+    "examples": [
+      "Verileriniz, kampanyalar için pazarlama ortaklarımızla paylaşılabilir."
+    ],
+    "plain": "Bilgilerin bu site dışındaki şirketlerin eline geçebilir.",
+    "action": "Hangi şirketlerle paylaşıldığının listesi var mı bak, reklam paylaşımını kapat."
+  },
+  {
+    "id": "auto_renewal",
+    "title": "Otomatik yenileme",
+    "source": "custom",
+    "severity": "high",
+    "description": "Aboneliğin veya denemenin kullanıcı bir şey yapmadan kendiliğinden yenilenmesi ve ücret çekilmesi.",
+    "patterns": [
+      "otomatik( olarak)?( \\S+){0,3} (yenile|uzat|tahsil|ücretli)",
+      "kendiliğinden (yenile|uza)",
+      "automatic(ally)?[- ]?( \\S+){0,2}(renew|charge)",
+      "auto-?renew"
+    ],
+    "exclude": [
+      "otomatik( olarak)? (yenilenmez|yenilenmeyecek|uzamaz)"
+    ],
+    "examples": [
+      "Deneme süresi bitince aboneliğiniz otomatik olarak yenilenir."
+    ],
+    "plain": "Sen iptal etmezsen abonelik devam eder ve kartından para çekilir.",
+    "action": "Yenileme tarihinden birkaç gün öncesine takvim hatırlatması koy."
+  },
+  {
+    "id": "cancel_barrier",
+    "title": "İptali zorlaştıran şart",
+    "source": "custom",
+    "severity": "high",
+    "description": "İptal için uzun ihbar süresi, yazılı dilekçe, noter, telefon veya ek ücret gibi engeller konması.",
+    "patterns": [
+      "(iptal|fesih|fesh|cayma)( |\\S)*( \\S+){0,14} (noter|iadeli taahhütlü|ıslak imza|yazılı (olarak|bildirim|başvuru|talep)|en az \\S+( \\S+)? (gün|ay|hafta) önce)",
+      "(noter|iadeli taahhütlü|ıslak imza|en az \\S+( \\S+)? (gün|ay|hafta) önce)( \\S+){0,14} (iptal|fesih|fesh)",
+      "(iptal|cayma|erken ayrılma|erken fesih)( \\S+)? (bedeli|ücreti|cezası)",
+      "must cancel( \\S+){0,3} at least",
+      "cancel\\S*( \\S+){0,6} (not (automatically )?considered|in writing|certified mail|cancellation fee|early termination fee)"
+    ],
+    "exclude": [
+      "(iptal|cayma)( \\S+)? (bedeli|ücreti|cezası)( \\S+){0,3} (yok|alınmaz|talep edilmez)"
+    ],
+    "examples": [
+      "İptal talebinizi dönem bitiminden en az 30 gün önce yazılı olarak iletmeniz gerekir."
+    ],
+    "plain": "Ayrılmak kolay değil: belli bir süre önceden ya da özel bir yolla bildirmen gerekiyor.",
+    "action": "İptal için son günü ve istenen yolu şimdi not al, talebinin kopyasını sakla."
+  },
+  {
+    "id": "no_refund",
+    "title": "Para iadesi yok",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Ödenen ücretin hiçbir durumda veya kullanılmayan kısım için iade edilmemesi.",
+    "patterns": [
+      "iade (edilmez|edilmeyecek|yapılmaz|yapılmayacak|alınmaz|söz konusu değil|talep edilemez)",
+      "\\bno refunds?\\b",
+      "non-?refundable",
+      "payments are final",
+      "transactions are final",
+      "no obligation to( \\S+){0,3} refund",
+      "not( \\S+){0,2} prorate",
+      "won't be entitled to a refund"
+    ],
+    "examples": [
+      "Kullanılmayan aylara ait ücret iade edilmez."
+    ],
+    "plain": "Hizmeti kullanmasan da, erken ayrılsan da ödediğin para geri gelmeyebilir.",
+    "action": "Uzun dönem ödemeden önce aylık planla dene."
+  },
+  {
+    "id": "unilateral_change",
+    "title": "Şartları tek taraflı değiştirme",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Şirketin fiyatı, hizmeti veya sözleşmeyi tek başına değiştirebilmesi; kullanmaya devam etmenin değişikliği kabul sayılması.",
+    "patterns": [
+      "değişiklik\\S*( \\S+){0,2} kabul et(tiğiniz|miş)",
+      "(önceden )?(bildirim(de bulun)?|haber ver|bildir)\\S*( \\S+)? ?(yapmadan|yapmaksızın|bulunmaksızın|bulunmadan|vermeden|vermeksizin|mede?n|meksizin)( \\S+){0,8} değiştir",
+      "(koşul|şart|ücret|fiyat|sözleşme)\\S*( \\S+){0,8} (tek taraflı|dilediği zaman|istediği zaman|her zaman|herhangi bir zamanda)( \\S+){0,4} (değiştir|güncelle)",
+      "(modify|change|discontinue|update)\\b( \\S+){0,14} (without notice|at any time|with or without( \\S+)? notice)",
+      "at any time( \\S+){0,3} (to )?(modify|change|discontinue)",
+      "by continuing to use( \\S+){0,14} (agree|accept)",
+      "agreeing to the latest terms",
+      "may (choose to )?change (the|our) (prices|fees)",
+      "(koşul|şart|sözleşme|politika)\\S*( \\S+){0,10} (güncelleyebil|değiştirebil|güncellemeye karar ver)",
+      "may( \\S+)? (modify|update|change|amend)( \\S+){0,2} (terms|agreement|policy)",
+      "amended terms"
+    ],
+    "exclude": [
+      "you (may|can) (change|update|modify)"
+    ],
+    "examples": [
+      "Şirket, ücretleri önceden bildirim yapmaksızın değiştirebilir."
+    ],
+    "plain": "Bugün kabul ettiğin şartlar ya da fiyat, sana sorulmadan değişebilir.",
+    "action": "Şartların bugünkü hâlini PDF olarak sakla, tarihine dikkat et."
+  },
+  {
+    "id": "unilateral_termination",
+    "title": "Hesabı sebepsiz kapatma hakkı",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Şirketin hesabı herhangi bir nedenle, bildirim yapmadan askıya alabilmesi veya kapatabilmesi.",
+    "patterns": [
+      "(herhangi bir (zamanda|neden)|sebep göstermeksizin|gerekçe göstermeden|bildirimsiz|bildirimde bulunmaksızın)( \\S+){0,16} (askıya al|sonlandırabil|kapatabil|feshedebil)",
+      "(suspend|terminate|cancel|revoke|disable)\\b( \\S+){0,16} (for any reason|at any time|without( \\S+)? notice|with or without cause)",
+      "cut off access( \\S+){0,2} without",
+      "refuse( \\S+){0,8} for any reason"
+    ],
+    "exclude": [
+      "^(you|siz) (can|may)",
+      "you (can|may) (cancel|terminate|stop)",
+      "sonlandırmayı seçebilirsiniz"
+    ],
+    "examples": [
+      "Şirket hesabınızı herhangi bir nedenle bildirimde bulunmaksızın kapatabilir."
+    ],
+    "plain": "Şirket, sebep göstermeden hesabını kapatabilir. İçindekilere erişimini kaybedebilirsin.",
+    "action": "Önemli içeriklerinin yedeğini düzenli olarak dışarı al."
+  },
+  {
+    "id": "liability_cap",
+    "title": "Sorumluluğu reddetme veya sınırlama",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Şirketin zarar durumunda sorumlu olmadığını söylemesi veya sorumluluğunu küçük bir tutarla sınırlaması.",
+    "patterns": [
+      "sorumlu (olmaya|değildir|tutulama|olmadığ)",
+      "sorumluluğu\\S*( \\S+){0,8} (sınırlıdır|aşmaya|aşamaz)",
+      "sorumluluk kabul et(mez|me)",
+      "(not|never) be( held)? liable",
+      "not (liable|responsible)( or (liable|accountable|responsible))? (to|for)",
+      "aren't responsible",
+      "in no event( \\S+){0,12} liable",
+      "no liability",
+      "at your (sole|own) risk",
+      "liability is limited to",
+      "own( \\S+ and)? risk",
+      "(tüm|bütün) riskleri( \\S+){0,2} üstlen",
+      "no( \\S+ or)? liability"
+    ],
+    "examples": [
+      "Şirketin toplam sorumluluğu 500 TL ile sınırlıdır."
+    ],
+    "plain": "Bir şey ters giderse şirket zararını karşılamayabilir ya da çok azını karşılar.",
+    "action": "Kaybetmeyi göze alamayacağın veri veya işi yalnızca bu hizmete emanet etme."
+  },
+  {
+    "id": "indemnity",
+    "title": "Şirketin zararını sana ödetme",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Kullanıcının, şirketin uğrayacağı zararları ve avukat masraflarını karşılamayı kabul etmesi.",
+    "patterns": [
+      "tazmin et(meyi|eceğ)|tazmin edece",
+      "\\bindemnify\\b"
+    ],
+    "examples": [
+      "Şirketi her türlü talebe karşı tazmin etmeyi kabul edersiniz."
+    ],
+    "plain": "Senin kullanımın yüzünden dava açılırsa masrafı sen ödeyebilirsin.",
+    "action": "Hizmeti iş için kullanacaksan bu maddeyi bir uzmana sor."
+  },
+  {
+    "id": "broad_license",
+    "title": "İçeriğini kullanma hakkı",
+    "source": "custom",
+    "severity": "medium",
+    "description": "Kullanıcının yüklediği içeriği kullanması, değiştirmesi veya yayımlaması için şirkete geniş ve ücretsiz lisans verilmesi.",
+    "patterns": [
+      "(telifsiz|bedelsiz|dünya (genelinde|çapında))( \\S+){0,8} (lisans|kullanım hakkı)",
+      "royalty-free",
+      "ücretsiz ve( \\S+){0,6} kullanmasına izin",
+      "free to use them without any restriction"
+    ],
+    "examples": [
+      "İçeriğinizi kullanmamız için bize telifsiz ve dünya genelinde geçerli bir lisans verirsiniz."
+    ],
+    "plain": "Yüklediğin içeriği şirket sana ödeme yapmadan kullanabilir.",
+    "action": "Başkasının kullanmasını istemediğin içeriği buraya yükleme."
+  },
+  {
+    "id": "foreign_forum",
+    "title": "Yabancı hukuk veya mahkeme",
+    "source": "custom",
+    "severity": "low",
+    "description": "Uyuşmazlıkta yabancı bir ülkenin hukukunun veya mahkemesinin ya da zorunlu tahkimin geçerli olması.",
+    "patterns": [
+      "(kaliforniya|delaware|new york|irlanda|ingiltere|lüksemburg|abd)\\S*( \\S+){0,6} (hukuk|kanunlarına|mahkeme)",
+      "tahkim",
+      "governed by the laws? of",
+      "(binding|mandatory) arbitration",
+      "class action"
+    ],
+    "examples": [
+      "Bu sözleşme Kaliforniya hukukuna tabidir."
+    ],
+    "plain": "Anlaşmazlık olursa hakkını başka bir ülkenin kurallarına göre araman istenebilir.",
+    "action": "Bulunduğun ülkenin tüketici haklarının saklı tutulup tutulmadığına bak."
+  }
+]

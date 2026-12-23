@@ -1,0 +1,81 @@
+{
+  "title": "Automattic Ads Terms of Service",
+  "lang": "en",
+  "split": "kor2",
+  "source": "https://github.com/Automattic/legalmattic",
+  "commit": "79db26dbedd0d7fc61f55b0f730f9f06898fbc65",
+  "license": "CC BY-SA 4.0",
+  "risks": [
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "subject to binding arbitration and a waiver of class action"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "through final and binding arbitration"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "waive our rights to have our claims decided"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "only on an individual basis"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "Class arbitrations, class actions, private attorney"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "governed by California law"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "automatically update Jetpack Ads or WordAds"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "we have to change the legal terms"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "will be subject to the new Terms going forward"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "terminate your access to all or any part"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "shall not have any liability for any indirect"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "our liability shall not exceed $5.23"
+    },
+    {
+      "rule_id": "indemnity",
+      "anchor": "You will indemnify, defend, and hold"
+    }
+  ],
+  "disputed": [
+    "arbitration shall be finally settled",
+    "arbitration will be held in",
+    "decision may be enforced",
+    "prevailing party shall be entitled",
+    "The notice will designate",
+    "If we make material changes",
+    "you agree to be bound by these Terms",
+    "not allowed to create a new account",
+    "withhold unpaid amounts",
+    "no warranties of any kind",
+    "elect to take over control",
+    "settle any such claim",
+    "solely responsible for lawfully",
+    "must provide a tax ID",
+    "no obligation to make any payment",
+    "determined by us in our sole discretion",
+    "should survive termination"
+  ]
+}

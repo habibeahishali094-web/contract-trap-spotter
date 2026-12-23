@@ -1,0 +1,68 @@
+{
+  "title": "Crowdsignal Terms and Conditions",
+  "lang": "en",
+  "split": "kor1",
+  "source": "https://github.com/Automattic/legalmattic",
+  "commit": "79db26dbedd0d7fc61f55b0f730f9f06898fbc65",
+  "license": "CC BY-SA 4.0",
+  "risks": [
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "suspend or terminate your access to the software"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "your use of the software is at your sole risk"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "BE LIABLE TO YOU OR ANYONE ELSE"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "maximum liability of the owners and creators"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "not responsible for the availability or accuracy"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "LIABILITY IS LIMITED TO THE GREATEST EXTENT"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "modify or replace any part of this Agreement"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "continued use of the software following the posting"
+    },
+    {
+      "rule_id": "indemnity",
+      "anchor": "defend, indemnify and hold harmless"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "collect, use, sell, license and otherwise distribute"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "subscription will automatically renew"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "no obligation to provide a refund"
+    }
+  ],
+  "disputed": [
+    "delete any free account",
+    "block any users",
+    "DISCLAIM ALL WARRANTIES",
+    "NO WARRANTIES",
+    "give rise to any liability",
+    "will terminate the user",
+    "do not warrant",
+    "make any warranties"
+  ]
+}

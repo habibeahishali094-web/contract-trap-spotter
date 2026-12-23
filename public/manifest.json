@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Contract Trap Spotter",
+  "version": "1.0.0",
+  "description": "Kullanım koşulları ve gizlilik metinlerindeki riskli maddeleri orijinal alıntısıyla gösterir. Hukuki tavsiye değildir.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["http://*/*", "https://*/*"], "js": ["detector.js"], "run_at": "document_idle" }],
+  "action": { "default_title": "Bu sayfayı tara" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}

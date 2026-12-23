@@ -1,0 +1,47 @@
+{
+  "title": "Firefox Kullanım Koşulları",
+  "lang": "tr",
+  "split": "ayar",
+  "source": "https://github.com/mozilla/legal-docs",
+  "commit": "c1a8a78e841ad69ac78a24de07cd759d6f79c675",
+  "license": "CC BY-SA 3.0",
+  "risks": [
+    {
+      "rule_id": "broad_license",
+      "anchor": "ek yükümlülüğü olmadan kullanmasına izin"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "Koşulları güncellemeye karar verebilir"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "değişiklikleri kabul ettiğiniz anlamına gelecektir"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "herhangi bir kişinin Firefox’a erişimini askıya alabilir"
+    },
+    {
+      "rule_id": "indemnity",
+      "anchor": "tazmin etmeyi kabul"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "herhangi bir sınırlamadan sorumlu olmayacağını"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "sorumlulukları özellikle reddetmektedir"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "500 ABD dolarıyla sınırlıdır"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "Kaliforniya hukuku bu sözleşme için"
+    }
+  ],
+  "disputed": []
+}

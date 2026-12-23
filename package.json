@@ -1,0 +1,34 @@
+{
+  "name": "contract-trap-spotter",
+  "version": "1.0.0",
+  "description": "Sözleşme tuzaklarını orijinal alıntısıyla gösteren Chrome uzantısı",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke.ts",
+    "eval": "tsx scripts/eval.ts",
+    "eval:injection": "tsx scripts/injection-eval.ts",
+    "site": "node scripts/serve.mjs",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@page-agent/core": "1.12.4",
+    "@page-agent/page-controller": "1.12.4",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.4",
+    "cypress": "^16.7.0",
+    "dotenv": "^18.0.6",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  }
+}

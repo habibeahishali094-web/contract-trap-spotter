@@ -1,0 +1,174 @@
+{
+  "title": "WordPress.com Terms of Service (8b–8l bölümleri çıkarıldı)",
+  "lang": "en",
+  "split": "ayar",
+  "source": "https://github.com/Automattic/legalmattic",
+  "commit": "79db26dbedd0d7fc61f55b0f730f9f06898fbc65",
+  "license": "CC BY-SA 4.0",
+  "risks": [
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "charge you in the automatically-renewing interval"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "automatically charge the then-applicable fees"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "automatically renew for the full price"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "automatically renew and we’ll charge"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "website subscription) are automatically renewed"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "automatically renew and your payment method"
+    },
+    {
+      "rule_id": "auto_renewal",
+      "anchor": "automatically charged once each year"
+    },
+    {
+      "rule_id": "cancel_barrier",
+      "anchor": "must cancel at least one month before"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "we may automatically change, update, or add on"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "We may change our fees at any time"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "change our fees going forward"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "modify the Terms from time to time"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "amended Terms will be effective immediately"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "By continuing to use our Services after"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "no refunds and all payments are final"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "won’t be entitled to a refund"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "no obligation to provide a refund"
+    },
+    {
+      "rule_id": "no_refund",
+      "anchor": "waive any right of withdrawal"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "cancel or revoke your access to Paid Services without notice"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "terminate your access to all or any part"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "to any individual or entity for any reason"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "terminate the Agreement at any time without notice"
+    },
+    {
+      "rule_id": "broad_license",
+      "anchor": "free to use them without any restriction"
+    },
+    {
+      "rule_id": "broad_license",
+      "anchor": "worldwide, royalty-free, transferable"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "Content available to select third parties"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "not responsible for any use or effects of Content"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "aren’t responsible for any harm resulting from anyone"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "no responsibility or liability for, any communications"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "not responsible for refunding fees"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "at your own discretion and risk"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "In no event will Automattic"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "no liability for any failure or delay"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "total liability is limited to the greater"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "at your own risk, and we won’t be responsible"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "disclaim Google’s liability"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "governed by the laws of the state of California"
+    },
+    {
+      "rule_id": "indemnity",
+      "anchor": "agree to indemnify and hold harmless"
+    }
+  ],
+  "disputed": [
+    "data will be handled in accordance with the Third Party",
+    "Third-Party Services may request or require access",
+    "solely responsible and liable for your use",
+    "reblog",
+    "delete or revert the website",
+    "European Users: If we cause damage",
+    "change, update",
+    "suspend or disable it",
+    "make no warranties",
+    "sign a Traffic Assignment Letter",
+    "hereby disclaim all warranties",
+    "aren’t responsible",
+    "fully responsible for the Content",
+    "Automattic isn’t liable for damages"
+  ]
+}

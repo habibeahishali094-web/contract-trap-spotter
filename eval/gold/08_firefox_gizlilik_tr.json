@@ -1,0 +1,46 @@
+{
+  "title": "Firefox Gizlilik Bildirimi (yalnızca \"Verileriniz nasıl kullanılır?\" bölümü)",
+  "lang": "tr",
+  "split": "kor2",
+  "source": "https://github.com/mozilla/legal-docs",
+  "commit": "c1a8a78e841ad69ac78a24de07cd759d6f79c675",
+  "license": "CC BY-SA 3.0",
+  "risks": [
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "doğrudan arama sağlayıcınıza gönderilir"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "pazarlama iş ortaklarımızla da bilgi paylaşır"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "pazarlama iş ortaklarımıza gönderilir ve Mozilla ile paylaşılır"
+    },
+    {
+      "rule_id": "kvkk_explicit_consent",
+      "anchor": "varsayılan olarak otomatik bir şekilde bize gönderilir"
+    }
+  ],
+  "disputed": [
+    "dayalı olarak reklamcılık iş ortaklarımızla paylaşılır",
+    "kimliksizleştirilmiş arama ve etkileşim verileri alır",
+    "sınırlı bilgiler paylaşabiliriz",
+    "aracılığıyla yalnızca Mozilla ve/veya reklamcılık",
+    "toplu hale getirilmiş bilgiler alır",
+    "isimsizleştirilmiş veriler paylaşabilir",
+    "web API’lerini kullanarak veri toplayabilir",
+    "sağlayıcının kullanım koşullarına",
+    "çözümleyici hizmetine yönlendirir",
+    "Sertifika Yetkilileriyle doğrularız",
+    "sizden izin istemeden bu bilgileri toplarız",
+    "Günlük Kullanım Ping’ini etkilemeyeceğini",
+    "Firefox Arama Önerilerini gösterir",
+    "reklam sağlayıcılarıyla çalışırız",
+    "üçüncü taraf yapay zeka modellerini entegre",
+    "Özel olarak hangi verilerin paylaşıldığı",
+    "bir Mozilla sunucusuna gönderilir",
+    "hangi sunuculara bağlandığınızı"
+  ]
+}

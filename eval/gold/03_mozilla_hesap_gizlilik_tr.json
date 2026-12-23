@@ -1,0 +1,41 @@
+{
+  "title": "Mozilla Hesapları Gizlilik Bildirimi",
+  "lang": "tr",
+  "split": "ayar",
+  "source": "https://github.com/mozilla/legal-docs",
+  "commit": "c1a8a78e841ad69ac78a24de07cd759d6f79c675",
+  "license": "CC BY-SA 3.0",
+  "risks": [
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "aşağıdaki taraflara ifşa edebiliriz"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "bağlı kuruluşlar ve iştiraklerle veri paylaşımında"
+    },
+    {
+      "rule_id": "custom_third_party_share",
+      "anchor": "birleşme, satın alma, varlık satışı"
+    },
+    {
+      "rule_id": "kvkk_international_transfer",
+      "anchor": "diğer yargı bölgelerine aktarılması gerekebilir"
+    },
+    {
+      "rule_id": "kvkk_retention_period",
+      "anchor": "süresiz olarak saklanabilir"
+    },
+    {
+      "rule_id": "kvkk_retention_period",
+      "anchor": "daha uzun süreler boyunca saklayabiliriz"
+    }
+  ],
+  "disputed": [
+    "yüklenicilerle çalışırız",
+    "isimsizleştirilmiş veriler paylaşabilir",
+    "ilk açılma",
+    "ilişkili verileri saklayabiliriz",
+    "ifşa etmemiz gerekebilir"
+  ]
+}

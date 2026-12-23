@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+dist-e2e/
+cypress/videos/
+cypress/screenshots/
+_yedek_*

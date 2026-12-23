@@ -1,0 +1,54 @@
+{
+  "title": "Mozilla Hesapları Hizmet Koşulları",
+  "lang": "tr",
+  "split": "ayar",
+  "source": "https://github.com/mozilla/legal-docs",
+  "commit": "c1a8a78e841ad69ac78a24de07cd759d6f79c675",
+  "license": "CC BY-SA 3.0",
+  "risks": [
+    {
+      "rule_id": "liability_cap",
+      "anchor": "hiçbir kayıptan sorumlu olmayacaktır"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "TÜM RİSKLERİ KENDİNİZ ÜSTLENİRSİNİZ"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "NİTELİĞİNDEKİ HASARLAR HUSUSUNDA SORUMLU"
+    },
+    {
+      "rule_id": "liability_cap",
+      "anchor": "500 DOLARI (BEŞ YÜZ DOLAR)"
+    },
+    {
+      "rule_id": "broad_license",
+      "anchor": "telifsiz ve dünya genelinde geçerli bir lisans"
+    },
+    {
+      "rule_id": "unilateral_termination",
+      "anchor": "erişiminizi askıya alabilir veya sonlandırabiliriz"
+    },
+    {
+      "rule_id": "indemnity",
+      "anchor": "tazmin edeceğinizi"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "muhtelif zamanlarda güncelleyebilir"
+    },
+    {
+      "rule_id": "unilateral_change",
+      "anchor": "bu değişiklikleri kabul ettiğiniz anlamına gelir"
+    },
+    {
+      "rule_id": "foreign_forum",
+      "anchor": "Kaliforniya eyaletinin kanunlarına tabidir"
+    }
+  ],
+  "disputed": [
+    "önemli kısıtlamalar mevcuttur",
+    "AÇIKÇA VEYA İMA YOLUYLA REDDEDER"
+  ]
+}
